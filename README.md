@@ -52,6 +52,8 @@ Video Kareleri (UAV Video Stream)
 
 ```text
 uav_object_detection/
+|── models/
+│   ├── trained_yolo26s.pt # VisDrone veri seti ile eğitilmiş YOLO modeli
 ├── src/
 │   ├── __init__.py        # Paket tanımlayıcı
 │   ├── converter.py       # SAHI -> Supervision Detections dönüştürücü
