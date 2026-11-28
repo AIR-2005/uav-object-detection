@@ -1,0 +1,27 @@
+# Temel Derin Öğrenme ve Nesne Tespiti
+ultralytics>=8.4.0
+torch>=2.0.0
+torchvision>=0.15.0
+
+
+
+# Küçük Hedef Dilimleme (SAHI) ve Çoklu Nesne Takibi (ByteTrack)
+sahi>=0.11.18
+supervision>=0.25.0
+trackers>=2.0.0
+
+
+
+# Görüntü İşleme, Sayısal Hesaplama ve İlerleme Çubuğu
+opencv-python>=4.8.0
+numpy>=1.24.0
+tqdm>=4.66.0
+
+
+
+# ONNX ve TensorRT FP16 Dönüşüm / Hızlandırma (NVIDIA GPU)
+onnx>=1.16.0
+onnxslim>=0.1.50
+onnxruntime-gpu>=1.18.0
+tensorrt>=10.0.0
+nvidia-modelopt[onnx]>=0.44
